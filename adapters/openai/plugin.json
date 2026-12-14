@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "doze-squad-produto-reference",
+  "version": "0.1.0",
+  "description": "Pacote local de instruções adaptadas dos nove perfis públicos do Doze Squad Produto; não publicado em marketplace.",
+  "license": "MIT"
+}
