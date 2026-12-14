@@ -1,18 +1,30 @@
-# Doze Tech · Desenvolvimento de Produto
-
-<p align="center">
-  <img src="docs/doze-capa.svg" alt="Céu azul e nuvens da Doze Tech, com uma mão sustentando uma esfera de vidro." width="100%">
-</p>
-
-## Do briefing ao produto testável.
+<p align="center"><sub>DOZE TECH &nbsp; / &nbsp; SQUADS ABERTOS</sub></p>
+<h1 align="center">Desenvolvimento de Produto</h1>
+<p align="center"><img src="docs/doze-capa.svg" alt="Uma mão sustenta uma esfera de vidro acima das nuvens, sob céu azul." width="100%"></p>
+<h2 align="center">Do briefing ao produto testável.</h2>
+<p align="center"><strong>PROBLEMA  &nbsp; → &nbsp;  PROTÓTIPO  &nbsp; → &nbsp;  ACEITE</strong></p>
 
 Organize descoberta, design, engenharia e QA independente. Comece pelo exemplo de agenda ou aplique o fluxo ao seu próprio briefing.
 
 **9 perfis de especialistas** · **Exemplos fictícios** · [Licença MIT](LICENSE)
 
-[Começo rápido](#começo-rápido) · [Fluxo](docs/fluxo.md) · [Papéis](docs/papeis.md) · [Perfis Claude Code](.claude/agents/) · [Exemplo](exemplos/caso.md)
+[Começo rápido](#começo-rápido) · [Fluxo](docs/fluxo.md) · [Papéis](docs/papeis.md) · [Perfis Claude Code](.claude/agents/) · [Exemplo](exemplos/caso.md) · [Escolher plataforma](#escolher-plataforma)
 
-> **Compatibilidade.** A prévia da Mangaba reconheceu 9 perfis na [revisão pública testada](https://github.com/GabArtista/doze-squad-produto/tree/35ecc08615acf1d5178e4fafcf8743bbd0e258b2). Esta atualização é só visual e não muda os arquivos dos agentes. A prévia não comprova execução ou publicação na vitrine. Este repositório público não inclui os adaptadores multiplataforma.
+## Escolher plataforma
+
+<table aria-label="Escolher plataforma"><tbody>
+<tr><td width="50%"><a href=".claude/agents/"><img src="docs/visual/claude.svg" alt="Claude Code: Perfis originais, 09 perfis" width="100%"></a></td><td width="50%"><a href="https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0/adapters/codex"><img src="docs/visual/codex.svg" alt="Codex: Skills de projeto, v0.1.0" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0/adapters/crewai"><img src="docs/visual/crewai.svg" alt="CrewAI: Plano e configuração, v0.1.0" width="100%"></a></td><td width="50%"><a href="https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0/adapters/openai"><img src="docs/visual/openai.svg" alt="OpenAI / ChatGPT: Pacote de referência, v0.1.0" width="100%"></a></td></tr>
+</tbody></table>
+
+| Plataforma | Versão | O que foi conferido |
+|---|---|---|
+| Mangaba / Claude Code | [Perfis na branch principal](.claude/agents/) | 9 perfis canônicos, inalterados desde a [prévia já reconhecida](https://github.com/GabArtista/doze-squad-produto/tree/35ecc08615acf1d5178e4fafcf8743bbd0e258b2). |
+| Codex | [Skills · v0.1.0](https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0/adapters/codex) | Formato e metadados; sessão real não validada. |
+| CrewAI | [Configuração · v0.1.0](https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0/adapters/crewai) | Plano sequencial local com fixture; execução com provedor não validada. |
+| OpenAI / ChatGPT | [Pacote de referência · v0.1.0](https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0/adapters/openai) | Manifesto e skills de referência; não é um app/GPT publicado. |
+
+A [edição multiplataforma](https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0) está no **mesmo repositório**, em branch separada, com pacote próprio por plataforma e licença MIT. A `main` continua como link de importação da Mangaba, sem arquivos CrewAI extras que possam ser interpretados como uma segunda equipe. A publicação do escritório e a execução dos agentes são etapas separadas. Consulte também os [limites de distribuição](https://github.com/GabArtista/doze-squad-produto/blob/versoes/v0.1.0/docs/plataformas-e-limites.md).
 
 Pacote local para revisão: perfis originais e receitas em português para orientar trabalho com uma pessoa responsável. Os arquivos em `.claude/agents/` seguem a estrutura documental de subagentes do Claude Code; execução em runtime não foi verificada.
 
