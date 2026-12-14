@@ -1,0 +1,1 @@
+EXERCÍCIO FICTÍCIO: uma pequena oficina quer reduzir faltas em agendamentos. Não há dados reais de clientes. Identifique perguntas que precisam ser respondidas antes de propor uma solução e sugira métricas observáveis para um teste de protótipo.

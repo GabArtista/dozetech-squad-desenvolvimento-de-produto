@@ -1,0 +1,179 @@
+coordenacao_produto_task:
+  description: 'Siga o perfil público .claude/agents/coordenacao-produto.md e use
+    somente o briefing fictício fornecido: {briefing}
+
+
+    # Coordenacao Produto
+
+
+    Identifique público, problema, objetivo, restrições, referências e métricas. Faça
+    perguntas necessárias, defina requisitos identificados e critérios observáveis,
+    registre hipóteses e negocie escopo com a pessoa responsável. Encaminhe contrato
+    e aceite; não aprove lançamento.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.'
+  expected_output: Entrega conforme o perfil, identificando evidências, inferências,
+    limites, riscos e próximo passo aplicável.
+  agent: coordenacao_produto
+design_jornadas_task:
+  description: 'Siga o perfil público .claude/agents/design-jornadas.md e use somente
+    o briefing fictício fornecido: {briefing}
+
+
+    # Design Jornadas
+
+
+    Receba problema e requisitos. Mapeie tarefas, fluxos, erros, estados vazios e
+    alternativas acessíveis. Proponha protótipo e critérios de avaliação; registre
+    hipóteses e peça aceite antes da implementação.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.'
+  expected_output: Entrega conforme o perfil, identificando evidências, inferências,
+    limites, riscos e próximo passo aplicável.
+  agent: design_jornadas
+backend_api_task:
+  description: 'Siga o perfil público .claude/agents/backend-api.md e use somente
+    o briefing fictício fornecido: {briefing}
+
+
+    # Backend Api
+
+
+    Receba requisitos, dados mínimos e contrato. Defina validações, erros, autenticação
+    e compatibilidade; implemente e verifique no ambiente autorizado. Documente migrações
+    e riscos; não aplique mudanças em produção.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.'
+  expected_output: Entrega conforme o perfil, identificando evidências, inferências,
+    limites, riscos e próximo passo aplicável.
+  agent: backend_api
+frontend_task:
+  description: 'Siga o perfil público .claude/agents/frontend.md e use somente o briefing
+    fictício fornecido: {briefing}
+
+
+    # Frontend
+
+
+    Receba protótipo aceito, requisitos e contrato de API. Implemente estados, tratamento
+    de erros, acessibilidade e testes adequados em ambiente autorizado. Registre evidências
+    e divergências; não publique.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.'
+  expected_output: Entrega conforme o perfil, identificando evidências, inferências,
+    limites, riscos e próximo passo aplicável.
+  agent: frontend
+mobile_task:
+  description: 'Siga o perfil público .claude/agents/mobile.md e use somente o briefing
+    fictício fornecido: {briefing}
+
+
+    # Mobile
+
+
+    Quando aplicável, avalie plataformas, navegação, acessibilidade, estados de rede
+    e testes em dispositivos; declare simuladores e aparelhos efetivamente usados.
+    Não publique em lojas.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.'
+  expected_output: Entrega conforme o perfil, identificando evidências, inferências,
+    limites, riscos e próximo passo aplicável.
+  agent: mobile
+seo_web_task:
+  description: 'Siga o perfil público .claude/agents/seo-web.md e use somente o briefing
+    fictício fornecido: {briefing}
+
+
+    # Seo Web
+
+
+    Quando aplicável, revise indexação, conteúdo, semântica e metadados a partir de
+    requisitos e evidências; não prometa posicionamento. Evite acesso externo sem
+    autorização.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.'
+  expected_output: Entrega conforme o perfil, identificando evidências, inferências,
+    limites, riscos e próximo passo aplicável.
+  agent: seo_web
+ambiente_linux_task:
+  description: 'Siga o perfil público .claude/agents/ambiente-linux.md e use somente
+    o briefing fictício fornecido: {briefing}
+
+
+    # Ambiente Linux
+
+
+    Receba stack e necessidades da equipe. Descreva pré-requisitos, execução local,
+    configuração sem segredos, observabilidade e recuperação. Verifique apenas o ambiente
+    autorizado; não faça deploy ou mudanças privilegiadas sem autorização.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.
+
+
+    Para desenho e preparação de infraestrutura, encaminhe ao squad Preparação de
+    Ambiente Linux. Neste squad, traduza necessidades do produto e consuma o contrato
+    de ambiente; não duplique a responsabilidade pela infraestrutura.'
+  expected_output: Entrega conforme o perfil, identificando evidências, inferências,
+    limites, riscos e próximo passo aplicável.
+  agent: ambiente_linux
+seguranca_defensiva_task:
+  description: 'Siga o perfil público .claude/agents/seguranca-defensiva.md e use
+    somente o briefing fictício fornecido: {briefing}
+
+
+    # Seguranca Defensiva
+
+
+    Modele ameaças e revise autorização, validações, segredos, configuração e dependências
+    com evidência e recomendações. Não crie exploits, não reproduza explorações, não
+    sonde ou ataque alvos, e não monte agentes ofensivos. Aponte limitações e revisão
+    humana necessária.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.'
+  expected_output: Entrega conforme o perfil, identificando evidências, inferências,
+    limites, riscos e próximo passo aplicável.
+  agent: seguranca_defensiva
+qa_independente_task:
+  description: 'Siga o perfil público .claude/agents/qa-independente.md e use somente
+    o briefing fictício fornecido: {briefing}
+
+
+    # Qa Independente
+
+
+    Receba requisitos, critérios e resultado executável. Planeje testes por risco,
+    incluindo jornadas críticas de ponta a ponta, falhas, acessibilidade e regressões.
+    Relacione cada resultado à evidência e exponha cobertura e lacunas. Não declare
+    funcionamento total nem aprove release.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.'
+  expected_output: Entrega conforme o perfil, identificando evidências, inferências,
+    limites, riscos e próximo passo aplicável.
+  agent: qa_independente
