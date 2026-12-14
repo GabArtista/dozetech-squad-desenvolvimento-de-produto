@@ -17,18 +17,18 @@ Organize descoberta, design, engenharia e QA independente. Comece pelo exemplo d
 ## Escolher plataforma
 
 <table aria-label="Escolher plataforma"><tbody>
-<tr><td width="50%"><a href="https://github.com/GabArtista/doze-squad-produto/tree/claude-code"><img src="docs/visual/claude.svg" alt="Claude Code: Perfis originais, 09 perfis" width="100%"></a></td><td width="50%"><a href="https://github.com/GabArtista/doze-squad-produto/tree/codex"><img src="docs/visual/codex.svg" alt="Codex: Skills de projeto, v0.1.0" width="100%"></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/GabArtista/doze-squad-produto/tree/crewai"><img src="docs/visual/crewai.svg" alt="CrewAI: Plano e configuração, v0.1.0" width="100%"></a></td><td width="50%"><a href="https://github.com/GabArtista/doze-squad-produto/tree/openai"><img src="docs/visual/openai.svg" alt="OpenAI / ChatGPT: Pacote de referência, v0.1.0" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/claude-code"><img src="docs/visual/claude.svg" alt="Claude Code: Perfis originais, 09 perfis" width="100%"></a></td><td width="50%"><a href="https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/codex"><img src="docs/visual/codex.svg" alt="Codex: Skills de projeto, v0.1.0" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/crewai"><img src="docs/visual/crewai.svg" alt="CrewAI: Plano e configuração, v0.1.0" width="100%"></a></td><td width="50%"><a href="https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/openai"><img src="docs/visual/openai.svg" alt="OpenAI / ChatGPT: Pacote de referência, v0.1.0" width="100%"></a></td></tr>
 </tbody></table>
 
 | Plataforma | Branch | Entrada |
 |---|---|---|
-| Claude Code | [`claude-code`](https://github.com/GabArtista/doze-squad-produto/tree/claude-code) | Perfis Claude Code e link para a Mangaba. |
-| Codex | [`codex`](https://github.com/GabArtista/doze-squad-produto/tree/codex) | Skills na raiz do projeto. A `main` espelha esta branch. |
-| CrewAI | [`crewai`](https://github.com/GabArtista/doze-squad-produto/tree/crewai) | Configuração, fixture sintética e plano sem provedor. |
-| OpenAI / ChatGPT | [`openai`](https://github.com/GabArtista/doze-squad-produto/tree/openai) | Manifesto e skills de referência. Não é uma listagem. |
+| Claude Code | [`claude-code`](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/claude-code) | Perfis Claude Code e link para a Mangaba. |
+| Codex | [`codex`](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/codex) | Skills na raiz do projeto. A `main` espelha esta branch. |
+| CrewAI | [`crewai`](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/crewai) | Configuração, fixture sintética e plano sem provedor. |
+| OpenAI / ChatGPT | [`openai`](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/openai) | Manifesto e skills de referência. Não é uma listagem. |
 
-[Como manter as versões sincronizadas](docs/sincronizacao.md) · [Snapshot anterior](https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0)
+[Como manter as versões sincronizadas](docs/sincronizacao.md) · [Snapshot anterior](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/versoes/v0.1.0)
 
 Pacote local para revisão: perfis originais e receitas em português para orientar trabalho com uma pessoa responsável. Os arquivos em `.claude/agents/` seguem a estrutura documental de subagentes do Claude Code; execução em runtime não foi verificada.
 
