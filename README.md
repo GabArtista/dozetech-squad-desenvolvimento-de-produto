@@ -1,5 +1,5 @@
 <p align="center"><sub>DOZE TECH &nbsp; / &nbsp; SQUADS ABERTOS</sub></p>
-<h1 align="center">Desenvolvimento de Produto</h1>
+<h1 align="center">Dozetech - Squad de Desenvolvimento de Produto</h1>
 <p align="center"><img src="docs/doze-capa.svg" alt="Uma mão sustenta uma esfera de vidro acima das nuvens, sob céu azul." width="100%"></p>
 <h2 align="center">Do briefing ao produto testável.</h2>
 <p align="center"><strong>PROBLEMA  &nbsp; → &nbsp;  PROTÓTIPO  &nbsp; → &nbsp;  ACEITE</strong></p>
