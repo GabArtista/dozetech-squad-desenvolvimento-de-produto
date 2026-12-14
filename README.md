@@ -16,12 +16,12 @@ Organize descoberta, design, engenharia e QA independente. Comece pelo exemplo d
 
 | Plataforma | Versão | O que foi conferido |
 |---|---|---|
-| Mangaba / Claude Code | [Perfis na branch principal](.claude/agents/) | 9 perfis canônicos, inalterados desde a [prévia já reconhecida](https://github.com/GabArtista/doze-squad-produto/tree/35ecc08615acf1d5178e4fafcf8743bbd0e258b2). |
-| Codex | [Skills · v0.1.0](https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0/adapters/codex) | Formato e metadados; sessão real não validada. |
-| CrewAI | [Configuração · v0.1.0](https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0/adapters/crewai) | Plano sequencial local com fixture; execução com provedor não validada. |
-| OpenAI / ChatGPT | [Pacote de referência · v0.1.0](https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0/adapters/openai) | Manifesto e skills de referência; não é um app/GPT publicado. |
+| Mangaba / Claude Code | [Perfis na branch principal](.claude/agents/) | 9 perfis canônicos, inalterados desde a [prévia já reconhecida](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/35ecc08615acf1d5178e4fafcf8743bbd0e258b2). |
+| Codex | [Skills · v0.1.0](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/versoes/v0.1.0/adapters/codex) | Formato e metadados; sessão real não validada. |
+| CrewAI | [Configuração · v0.1.0](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/versoes/v0.1.0/adapters/crewai) | Plano sequencial local com fixture; execução com provedor não validada. |
+| OpenAI / ChatGPT | [Pacote de referência · v0.1.0](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/versoes/v0.1.0/adapters/openai) | Manifesto e skills de referência; não é um app/GPT publicado. |
 
-A [edição multiplataforma](https://github.com/GabArtista/doze-squad-produto/tree/versoes/v0.1.0) está no **mesmo repositório**, em branch separada, com pacote próprio por plataforma e licença MIT. A `main` continua como link de importação da Mangaba, sem arquivos CrewAI extras que possam ser interpretados como uma segunda equipe. A publicação do escritório e a execução dos agentes são etapas separadas. Consulte também os [limites de distribuição](https://github.com/GabArtista/doze-squad-produto/blob/versoes/v0.1.0/docs/plataformas-e-limites.md).
+A [edição multiplataforma](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/tree/versoes/v0.1.0) está no **mesmo repositório**, em branch separada, com pacote próprio por plataforma e licença MIT. A `main` continua como link de importação da Mangaba, sem arquivos CrewAI extras que possam ser interpretados como uma segunda equipe. A publicação do escritório e a execução dos agentes são etapas separadas. Consulte também os [limites de distribuição](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto/blob/versoes/v0.1.0/docs/plataformas-e-limites.md).
 
 Pacote local para revisão: perfis originais e receitas em português para orientar trabalho com uma pessoa responsável. Os arquivos em `.claude/agents/` seguem a estrutura documental de subagentes do Claude Code; execução em runtime não foi verificada.
 
